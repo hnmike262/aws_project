@@ -1,0 +1,14 @@
+ecom_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: athena
+      schema: ecom_bronze
+      database: ecom_bronze
+      s3_staging_dir: s3://ecom-analyzer-athena-results-hnmike/dbt/
+      region_name: ap-southeast-2
+      work_group: primary
+      # Credentials - use environment variables
+      aws_access_key_id: "{{ env_var('AWS_ACCESS_KEY_ID') }}"
+      aws_secret_access_key: "{{ env_var('AWS_SECRET_ACCESS_KEY') }}"
+      threads: 4

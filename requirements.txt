@@ -1,0 +1,12 @@
+# Astronomer Cosmos
+astronomer-cosmos==1.7.0
+
+# AWS Provider
+apache-airflow-providers-amazon==8.20.0
+
+# dbt configuration
+dbt-athena-community==1.8.4
+dbt-core==1.8.4
+
+# Astro utilities
+astro-run-dag

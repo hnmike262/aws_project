@@ -1,0 +1,36 @@
+version: 2
+
+sources:
+  - name: ecom_silver
+    database: awsdatacatalog
+    schema: ecom_silver
+    tables:
+      - name: products
+        description: "Raw products data from Silver layer"
+        tests:
+          - not_null:
+              column_name: product_id
+
+  - name: ecom_gold
+    database: awsdatacatalog
+    schema: ecom_gold
+    tables:
+      - name: dim_products
+        description: "Product dimension table"
+        tests:
+          - unique:
+              column_name: product_key
+          - not_null:
+              column_name: product_key
+
+      - name: dim_locations
+        description: "Location dimension table"
+        
+      - name: dim_categories
+        description: "Category dimension table"
+
+      - name: fact_sales
+        description: "Sales fact table"
+        tests:
+          - not_null:
+              column_name: total_revenue

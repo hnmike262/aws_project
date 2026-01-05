@@ -1,0 +1,36 @@
+15:57:06  Running with dbt=1.10.9
+15:57:06  dbt version: 1.10.9
+15:57:06  python version: 3.11.9
+15:57:06  python path: C:\Users\nnamn\AppData\Local\Programs\Python\Python311\python.exe
+15:57:06  os info: Windows-10-10.0.26100-SP0
+15:57:06  Using profiles dir at .
+15:57:06  Using profiles.yml file at .\profiles.yml
+15:57:06  Using dbt_project.yml file at C:\Users\nnamn\Downloads\aws_project\dbt\dbt_project.yml
+15:57:06  adapter type: athena
+15:57:06  adapter version: 1.9.5
+15:57:06  Configuration:
+15:57:06    profiles.yml file [OK found and valid]
+15:57:06    dbt_project.yml file [OK found and valid]
+15:57:06  Required dependencies:
+15:57:07   - git [OK found]
+
+15:57:07  Connection:
+15:57:07    s3_staging_dir: s3://ecom-analyzer-athena-results-hnmike/dbt/
+15:57:07    work_group: primary
+15:57:07    skip_workgroup_check: False
+15:57:07    region_name: ap-southeast-2
+15:57:07    database: ecom_bronze
+15:57:07    schema: ecom_bronze
+15:57:07    poll_interval: 1.0
+15:57:07    aws_profile_name: None
+15:57:07    aws_access_key_id: YOUR_KEY_HERE
+15:57:07    endpoint_url: None
+15:57:07    s3_data_dir: None
+15:57:07    s3_data_naming: schema_table_unique
+15:57:07    s3_tmp_table_dir: None
+15:57:07    debug_query_state: False
+15:57:07    seed_s3_upload_args: None
+15:57:07    lf_tags_database: None
+15:57:07    spark_work_group: None
+15:57:07  Registered adapter: athena=1.9.5
+
